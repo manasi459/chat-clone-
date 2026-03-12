@@ -1,0 +1,57 @@
+# ======================
+# Environment & Secrets
+# ======================
+.env
+.env.*
+!.env.example
+
+# ======================
+# Node.js / Backend
+# ======================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnp
+.pnp.js
+
+# Build output
+dist/
+build/
+
+# ======================
+# Frontend
+# ======================
+Frontend/node_modules/
+Frontend/dist/
+Frontend/build/
+Frontend/.env
+Frontend/.env.*
+
+# ======================
+# OS & Editor Files
+# ======================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code
+.vscode/
+!.vscode/extensions.json
+
+# JetBrains IDEs
+.idea/
+
+# ======================
+# Logs
+# ======================
+logs/
+*.log
+
+# ======================
+# Misc
+# ======================
+*.tmp
+*.swp
+*.bak
